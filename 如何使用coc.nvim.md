@@ -28,12 +28,12 @@ $ npm install
 :CocInstall coc-clangd
 ```
 
-# 配置
+# 配置coc
 ```
 :CocConfig
 ```
 ```
-  {
+{
   "languageserver": {
     "coc-clangd": {
       "command": "clangd",
@@ -47,9 +47,8 @@ $ npm install
     "v": "action:vsplit",
     "s": "action:split",
     "d": "expr:GetDeleteAction"
-    }
-
   }
+}
 ```
 
 
