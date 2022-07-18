@@ -27,3 +27,29 @@ $ npm install
 ```
 :CocInstall coc-clangd
 ```
+
+# 配置
+```
+:CocConfig
+```
+```
+  {
+  "languageserver": {
+    "coc-clangd": {
+      "command": "clangd",
+      "rootPatterns": ["compile_flags.txt", "compile_commands.json"],
+      "filetypes": ["c", "cc", "cpp", "c++", "objc", "objcpp"],
+    }
+  },
+
+  "list.normalMappings": {
+    "t": "action:tabe",
+    "v": "action:vsplit",
+    "s": "action:split",
+    "d": "expr:GetDeleteAction"
+    }
+
+  }
+```
+
+
