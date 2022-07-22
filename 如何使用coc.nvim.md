@@ -14,7 +14,7 @@ $ curl -sL install-node.vercel.app/lts | bash
 ```
 $ nodejs -v
 ```
-**Note:**
+**Note:**  
 要求nodejs >= 12.12:
 
 # 安装clangd
@@ -24,7 +24,7 @@ $ unzip clangd-linux-14.0.3.zip
 $ sudo ln -sf ./clangd_14.0.3/bin/clangd /usr/bin/clangd
 ```
 
-**Note**
+**Note**  
 如果通过coc-clang扩展来安装clangd的话， 那么以上步骤可以忽略。
 
 # 安装coc.nvim插件
